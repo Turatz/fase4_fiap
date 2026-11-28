@@ -23,3 +23,16 @@ class GerenciadorModulos:
 
     def buscar_modulo(self, identificador):
         return self.modulos.get(identificador)
+
+    
+    def calcular_consumo_total(self):
+
+        consumo_total = 0
+
+        for modulo in self.modulos.values():
+
+            if modulo.consultar_status() == "ativo":
+                consumo_total += modulo.consumo_energetico
+
+        return consumo_total
+
