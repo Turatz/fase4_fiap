@@ -40,6 +40,14 @@ class GerenciadorModulos:
 
         return consumo_total
 
+    def atualizar_consumo_original(self, identificador, novo_consumo):
+
+        if identificador not in self.modulos:
+            raise ValueError("Módulo não encontrado.")
+
+        self.consumos_originais[identificador] = novo_consumo
+
+
     def aplicar_modo(self, modo):
 
         reducoes = {
