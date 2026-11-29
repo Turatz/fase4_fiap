@@ -105,3 +105,39 @@ def dijkstra(grafo, origem, destino):
         "caminho": caminho,
         "custo": distancias[destino]
     }
+
+
+def identificar_conexoes_criticas(grafo):
+
+    conexoes_criticas = []
+
+    for origem in grafo.vertices:
+        for destino, peso in list(
+            grafo.lista_adjacencia[origem].items()
+        ):
+
+            # Evita analisar a mesma conexão duas vezes.
+            if grafo.vertices.index(origem) >= grafo.vertices.index(destino):
+                continue
+
+            # Remove temporariamente a conexão.
+            del grafo.lista_adjacencia[origem][destino]
+            del grafo.lista_adjacencia[destino][origem]
+
+            # Verifica quantos módulos continuam acessíveis.
+            inicio = grafo.vertices[0]
+            visitados = busca_largura(grafo, inicio)
+
+            # Se algum módulo ficar isolado, a conexão é crítica.
+            if len(visitados) < len(grafo.vertices):
+                conexoes_criticas.append({
+                    "origem": origem,
+                    "destino": destino,
+                    "peso": peso
+                })
+
+            # Restaura a conexão original.
+            grafo.lista_adjacencia[origem][destino] = peso
+            grafo.lista_adjacencia[destino][origem] = peso
+
+    return conexoes_criticas

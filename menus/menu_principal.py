@@ -1,13 +1,16 @@
+
 from menus.menu_modulo import menu_gerenciar_modulos
 from menus.menu_modos import menu_modos
 from menus.menu_energia import menu_gerenciar_energia
+from menus.menu_rede import menu_rede
 
 
 def menu_principal(
     gerenciador,
     gerenciador_modos,
     gerenciador_energia,
-    armazenamento
+    armazenamento,
+    gerenciador_rede
 ):
 
     print("\n===== SIGIC =====")
@@ -29,7 +32,15 @@ def menu_principal(
             menu_gerenciar_modulos(gerenciador)
 
         case 2:
-            ...
+            print("\n===== INFRAESTRUTURA DA COLÔNIA =====")
+
+            for nome, modulo in gerenciador.listar_modulos().items():
+                print(f"\nMódulo: {modulo.nome}")
+                print(f"Consumo energético: {modulo.consumo_energetico} kWh")
+                print(f"Prioridade operacional: {modulo.prioridade_operacional}")
+                print(f"Capacidade de armazenamento: {modulo.capacidade_armazenamento} kWh")
+                print(f"Necessidade de comunicação: {modulo.necessidade_comunicacao}")
+                print(f"Status: {modulo.consultar_status()}")
 
         case 3:
             menu_gerenciar_energia(
@@ -40,7 +51,7 @@ def menu_principal(
             )
 
         case 4:
-            ...
+            menu_rede(gerenciador_rede)
 
         case 5:
             menu_modos(gerenciador_modos)
