@@ -17,6 +17,10 @@ class GerenciadorModulos:
             "suporte_medico": SuporteMedico(),
             "producao_oxigenio": ProducaoOxigenio()
         }
+        self.consumos_originais = {
+          nome: modulo.consumo_energetico
+           for nome, modulo in self.modulos.items()
+        }
 
     def listar_modulos(self):
         return self.modulos
@@ -35,4 +39,40 @@ class GerenciadorModulos:
                 consumo_total += modulo.consumo_energetico
 
         return consumo_total
+
+    def aplicar_modo(self, modo):
+
+        reducoes = {
+        "normal": 0,
+        "economico": 0.20,
+        "emergencia": 0.50
+        }
+
+        if modo not in reducoes:
+            raise ValueError("Modo de operação inválido.")
+
+        reducao = reducoes[modo]
+
+        modulos_essenciais = [
+            "producao_oxigenio",
+            "habitacao",
+            "agricultura",
+            "suporte_medico"
+        ]
+
+        for nome, modulo in self.modulos.items():
+
+            consumo_original = self.consumos_originais[nome]
+
+            modulo.consumo_energetico = round(
+                consumo_original * (1 - reducao), 2
+            )
+
+            if modo == "emergencia":
+                if nome in modulos_essenciais:
+                    modulo.ativar()
+                else:
+                    modulo.desativar()
+            else:
+                modulo.ativar()
 

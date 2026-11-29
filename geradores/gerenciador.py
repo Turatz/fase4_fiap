@@ -26,9 +26,26 @@ class GerenciadorEnergia:
             "producao_total": self.producao_total
         }
 
-    def executar_ciclo(self, gerenciador_modulos, armazenamento):
+   
+    def executar_ciclo(
+        self,
+        gerenciador_modulos,
+        gerenciador_modos,
+        armazenamento
+    ):
 
         self.gerar_energia()
+
+        energia_percentual = (
+            armazenamento.energia_principal
+            / armazenamento.capacidade_principal
+        ) * 100
+
+        modo = gerenciador_modos.atualizar_modo(
+            energia_percentual
+        )
+
+        gerenciador_modulos.aplicar_modo(modo)
 
         producao = self.consultar_producao()
 
@@ -41,6 +58,7 @@ class GerenciadorEnergia:
 
         resultado.update(producao)
         resultado["consumo_total"] = consumo
+        resultado["modo_operacao"] = modo
 
         resultado.update(armazenamento.consultar_armazenamento())
 
