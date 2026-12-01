@@ -27,6 +27,9 @@ class GerenciadorRede:
         for modulo in modulos:
             self.grafo.adicionar_vertice(modulo)
 
+        # Pesos representam distâncias simuladas em quilômetros (km).
+        # O Dijkstra utiliza essas distâncias para encontrar a rota mais curta.
+
         conexoes = [
             ("armazenamento", "habitacao", 10),
             ("armazenamento", "agricultura", 15),

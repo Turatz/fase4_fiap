@@ -63,7 +63,7 @@ def menu_rede(gerenciador_rede):
 
                     if resultado["caminho"]:
                         print("\nMenor caminho:", resultado["caminho"])
-                        print("Custo total:", resultado["custo"])
+                        print(f"Distância total: {resultado['custo']} km")
                     else:
                         print("\nNão existe caminho entre os módulos.")
 

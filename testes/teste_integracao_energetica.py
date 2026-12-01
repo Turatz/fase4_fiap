@@ -1,20 +1,25 @@
 from geradores.gerenciador import GerenciadorEnergia
 from modulos.gerenciador_modulos import GerenciadorModulos
+from modulos.gerenciador_modos import GerenciadorModos
 from energia.armazenamento import ArmazenamentoEnergia
 
 
 gerenciador_energia = GerenciadorEnergia()
 gerenciador_modulos = GerenciadorModulos()
+gerenciador_modos = GerenciadorModos()
 armazenamento = ArmazenamentoEnergia()
 
 
 resultado = gerenciador_energia.executar_ciclo(
     gerenciador_modulos,
+    gerenciador_modos,
     armazenamento
 )
 
 
 print("\n===== RELATÓRIO ENERGÉTICO DO SIGIC =====")
+
+print(f"\nModo de operação: {resultado['modo_operacao']}")
 
 print(f"\nProdução solar: {resultado['producao_solar']:.2f} kWh")
 print(f"Produção eólica: {resultado['producao_eolica']:.2f} kWh")

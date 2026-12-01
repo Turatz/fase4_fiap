@@ -50,6 +50,19 @@ class GerenciadorModulos:
 
     def aplicar_modo(self, modo):
 
+        """
+        Modelo matemático do consumo energético:
+
+        C(m) = soma de c_i * (1 - r_m)
+
+        c_i: consumo original de cada módulo.
+        r_m: percentual de redução do modo operacional.
+        C(m): consumo total dos módulos ativos.
+
+        No modo de emergência, apenas os módulos essenciais
+        permanecem ativos.
+        """
+
         reducoes = {
         "normal": 0,
         "economico": 0.20,

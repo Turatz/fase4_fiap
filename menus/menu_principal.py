@@ -1,4 +1,3 @@
-
 from menus.menu_modulo import menu_gerenciar_modulos
 from menus.menu_modos import menu_modos
 from menus.menu_energia import menu_gerenciar_energia
@@ -25,6 +24,7 @@ def menu_principal(
         opcao = int(input("Escolha uma opção: "))
     except ValueError:
         print("Digite uma opção numérica válida.")
+        input("\nPressione ENTER para continuar...")
         return True
 
     match opcao:
@@ -62,4 +62,5 @@ def menu_principal(
         case _:
             print("Opção inválida.")
 
+    input("\nPressione ENTER para continuar...")
     return True
