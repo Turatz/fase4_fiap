@@ -1,4 +1,4 @@
-from modulos.gerenciador_modulos import GerenciadorModulos
+from arquivos_auxiliares.modulos.gerenciador_modulos import GerenciadorModulos
 
 
 gerenciador = GerenciadorModulos()

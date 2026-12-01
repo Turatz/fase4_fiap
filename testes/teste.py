@@ -1,5 +1,5 @@
 
-from modulos.gerenciador_modos import GerenciadorModos
+from arquivos_auxiliares.modulos.gerenciador_modos import GerenciadorModos
 
 gerenciador = GerenciadorModos()
 

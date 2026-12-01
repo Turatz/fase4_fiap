@@ -1,5 +1,5 @@
 
-from geradores.gerenciador import GerenciadorEnergia
+from arquivos_auxiliares.geradores.gerenciador import GerenciadorEnergia
 
 gerenciador = GerenciadorEnergia()
 

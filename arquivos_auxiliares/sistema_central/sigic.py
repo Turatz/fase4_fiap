@@ -1,5 +1,5 @@
-from menus.menu_principal import menu_principal
-from menus.limpar_tela import limpar_tela
+from arquivos_auxiliares.menus.menu_principal import menu_principal
+from arquivos_auxiliares.menus.limpar_tela import limpar_tela
 
 
 class SIGIC:

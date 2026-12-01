@@ -1,7 +1,7 @@
-from menus.menu_modulo import menu_gerenciar_modulos
-from menus.menu_modos import menu_modos
-from menus.menu_energia import menu_gerenciar_energia
-from menus.menu_rede import menu_rede
+from arquivos_auxiliares.menus.menu_modulo import menu_gerenciar_modulos
+from arquivos_auxiliares.menus.menu_modos import menu_modos
+from arquivos_auxiliares.menus.menu_energia import menu_gerenciar_energia
+from arquivos_auxiliares.menus.menu_rede import menu_rede
 
 
 def menu_principal(

@@ -1,4 +1,4 @@
-from energia.armazenamento import ArmazenamentoEnergia
+from arquivos_auxiliares.energia.armazenamento import ArmazenamentoEnergia
 
 
 def executar_teste(titulo, energia_principal, energia_reserva, producao, consumo):

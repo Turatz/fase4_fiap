@@ -1,4 +1,4 @@
-from rede.gerenciador import GerenciadorRede
+from arquivos_auxiliares.rede.gerenciador import GerenciadorRede
 
 rede = GerenciadorRede()
 

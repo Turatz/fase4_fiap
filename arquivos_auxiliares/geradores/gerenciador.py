@@ -1,5 +1,5 @@
-from geradores.solar import GeradorSolar
-from geradores.eolica import GeradorEolico
+from arquivos_auxiliares.geradores.solar import GeradorSolar
+from arquivos_auxiliares.geradores.eolica import GeradorEolico
 
 
 class GerenciadorEnergia:

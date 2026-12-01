@@ -1,4 +1,4 @@
-from modulos.modulo_base import ModuloBase
+from arquivos_auxiliares.modulos.modulo_base import ModuloBase
 
 class Laboratorio(ModuloBase):
 

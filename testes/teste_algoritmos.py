@@ -1,5 +1,5 @@
-from rede.grafo import Grafo
-from rede.algoritmos import (
+from arquivos_auxiliares.rede.grafo import Grafo
+from arquivos_auxiliares.rede.algoritmos import (
     busca_largura,
     busca_profundidade,
     dijkstra

@@ -1,5 +1,5 @@
-from rede.grafo import Grafo
-from rede.algoritmos import identificar_conexoes_criticas
+from arquivos_auxiliares.rede.grafo import Grafo
+from arquivos_auxiliares.rede.algoritmos import identificar_conexoes_criticas
 
 
 grafo = Grafo()

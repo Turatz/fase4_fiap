@@ -1,5 +1,5 @@
 
-from energia.armazenamento import ArmazenamentoEnergia
+from arquivos_auxiliares.energia.armazenamento import ArmazenamentoEnergia
 
 armazenamento = ArmazenamentoEnergia()
 

@@ -1,7 +1,7 @@
-from geradores.gerenciador import GerenciadorEnergia
-from modulos.gerenciador_modulos import GerenciadorModulos
-from modulos.gerenciador_modos import GerenciadorModos
-from energia.armazenamento import ArmazenamentoEnergia
+from arquivos_auxiliares.geradores.gerenciador import GerenciadorEnergia
+from arquivos_auxiliares.modulos.gerenciador_modulos import GerenciadorModulos
+from arquivos_auxiliares.modulos.gerenciador_modos import GerenciadorModos
+from arquivos_auxiliares.energia.armazenamento import ArmazenamentoEnergia
 
 
 gerenciador_energia = GerenciadorEnergia()

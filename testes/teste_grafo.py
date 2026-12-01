@@ -1,4 +1,4 @@
-from rede.grafo import Grafo
+from arquivos_auxiliares.rede.grafo import Grafo
 
 
 grafo = Grafo()

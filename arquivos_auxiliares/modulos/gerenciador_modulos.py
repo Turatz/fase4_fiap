@@ -1,9 +1,9 @@
-from modulos.habitacao import Habitacao
-from modulos.agricultura import Agricultura
-from modulos.laboratorio import Laboratorio
-from modulos.comunicacao import Comunicacao
-from modulos.suporte_medico import SuporteMedico
-from modulos.producao_oxigenio import ProducaoOxigenio
+from arquivos_auxiliares.modulos.habitacao import Habitacao
+from arquivos_auxiliares.modulos.agricultura import Agricultura
+from arquivos_auxiliares.modulos.laboratorio import Laboratorio
+from arquivos_auxiliares.modulos.comunicacao import Comunicacao
+from arquivos_auxiliares.modulos.suporte_medico import SuporteMedico
+from arquivos_auxiliares.modulos.producao_oxigenio import ProducaoOxigenio
 
 
 class GerenciadorModulos:

@@ -1,4 +1,4 @@
-from menus.menu_edicao import editar_modulo
+from arquivos_auxiliares.menus.menu_edicao import editar_modulo
 
 def menu_gerenciar_modulos(gerenciador):
 

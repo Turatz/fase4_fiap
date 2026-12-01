@@ -1,10 +1,10 @@
-from modulos.modulo_base import ModuloBase
+from arquivos_auxiliares.modulos.modulo_base import ModuloBase
 
-class Habitacao(ModuloBase):
+class SuporteMedico(ModuloBase):
 
     def __init__(self):
         super().__init__(
-            nome="Habitação",
+            nome="Suporte medico",
             consumo_energetico=60,
             prioridade_operacional=3,
             capacidade_armazenamento=0,
