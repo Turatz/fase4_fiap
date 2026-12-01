@@ -1,4 +1,4 @@
-def menu_modos(gerenciador_modos):
+def menu_modos(gerenciador_modos, gerenciador_modulos):
 
     while True:
         dados = gerenciador_modos.consultar_modo()
@@ -22,14 +22,17 @@ def menu_modos(gerenciador_modos):
         match opcao:
             case 1:
                 gerenciador_modos.ativar_manual("normal")
+                gerenciador_modulos.aplicar_modo("normal")
                 print("Modo normal ativado manualmente.")
 
             case 2:
                 gerenciador_modos.ativar_manual("economico")
+                gerenciador_modulos.aplicar_modo("economico")
                 print("Modo econômico ativado manualmente.")
 
             case 3:
                 gerenciador_modos.ativar_manual("emergencia")
+                gerenciador_modulos.aplicar_modo("emergencia")
                 print("Modo emergência ativado manualmente.")
 
             case 4:

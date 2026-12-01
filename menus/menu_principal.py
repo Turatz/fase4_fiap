@@ -54,7 +54,7 @@ def menu_principal(
             menu_rede(gerenciador_rede)
 
         case 5:
-            menu_modos(gerenciador_modos)
+            menu_modos(gerenciador_modos, gerenciador)
 
         case 0:
             return False
