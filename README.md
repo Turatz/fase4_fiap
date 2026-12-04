@@ -31,10 +31,7 @@ Os dados são hipotéticos e servem como parâmetros da simulação.
 │   ├── geradores/             # geração solar e eólica
 │   ├── menus/                 # menus do terminal
 │   └── sistema_central/       # classe SIGIC, que integra tudo
-├── testes/                    # scripts de teste de cada parte do sistema
-├── rede_colonia.pdf           # diagrama e análise da rede da colônia
-├── documentacao_complementar.pdf
-└── link_video.txt             # link do vídeo de demonstração
+└── testes/                    # scripts de teste de cada parte do sistema
 ```
 
 ## Como executar
@@ -104,8 +101,6 @@ Os identificadores dos módulos são: `armazenamento`, `habitacao`, `agricultura
 - **Geração:** cada gerador (solar e eólico) produz `5 · x` kWh, com `x` de 1 a 100.
 - **ESG:** priorização dos sistemas críticos (oxigênio, habitação, agricultura e suporte médico), uso eficiente da energia, reserva para emergências e redução do desperdício.
 
-Os detalhes estão em `documentacao_complementar.pdf`.
-
 ## Testes
 
 Os scripts da pasta `testes/` testam cada parte do sistema. Para rodar um deles, a partir da raiz do projeto:
@@ -119,9 +114,6 @@ python -m testes.teste_ciclos
 
 Os demais seguem o mesmo padrão (`teste_armazenamento`, `teste_consumo`, `teste_energia`, `teste_gerenciadorrede`, `teste_integracao_energetica` e `teste_modos`).
 
-## Entrega
+## Vídeo de demonstração
 
-- **Código-fonte:** `codigo_fonte.py` e a pasta `arquivos_auxiliares/`
-- **Rede da colônia:** `rede_colonia.pdf`
-- **Documentação complementar:** `documentacao_complementar.pdf`
-- **Vídeo de demonstração:** https://youtu.be/L8bLG8Ctz3Q (também em `link_video.txt`)
+https://youtu.be/L8bLG8Ctz3Q
